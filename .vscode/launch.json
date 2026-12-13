@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"type":"java","name":"CyberShield (Windows Authentication)","request":"launch","mainClass":"CyberShield","cwd":"${workspaceFolder}","vmArgs":"-Djava.library.path=lib"}]}
